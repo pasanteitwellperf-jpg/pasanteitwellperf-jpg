@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="48" viewBox="0 0 156 48" role="img" aria-label="Escríbenos">
+<title>Escríbenos</title>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="1" y="1" width="154" height="46" rx="12" fill="#16130F" stroke="#F5670E" stroke-width="2"/>
+<g transform="translate(18 13) scale(.92)" fill="#F5670E"><path d="M2 4h20a1 1 0 011 1v14a1 1 0 01-1 1H2a1 1 0 01-1-1V5a1 1 0 011-1zm10 9L3.500 6.500V18h17V6.500zm0-2.500L19.800 6H4.200z"/></g>
+<text x="50" y="31" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" >Escríbenos</text>
+</svg>

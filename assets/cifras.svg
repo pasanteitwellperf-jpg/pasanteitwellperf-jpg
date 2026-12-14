@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Más de 1.500 trabajos ejecutados, más de 150 cortes exitosos, 98% de efectividad en cortes y más de 9 años de experiencia">
+<title>Más de 1.500 trabajos ejecutados, más de 150 cortes exitosos, 98% de efectividad en cortes y más de 9 años de experiencia</title>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="0" y="0" width="288" height="170" rx="18" fill="#16130F"/>
+<rect x="28" y="26" width="44" height="6" rx="3" fill="#F5670E"/>
+<text x="28" y="104" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" >1.500+</text>
+<text x="28" y="142" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#C3B9AD" >Trabajos ejecutados</text><rect x="304" y="0" width="288" height="170" rx="18" fill="#16130F"/>
+<rect x="332" y="26" width="44" height="6" rx="3" fill="#F5670E"/>
+<text x="332" y="104" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" >150+</text>
+<text x="332" y="142" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#C3B9AD" >Cortes de tubería exitosos</text><rect x="608" y="0" width="288" height="170" rx="18" fill="#16130F"/>
+<rect x="636" y="26" width="44" height="6" rx="3" fill="#F5670E"/>
+<text x="636" y="104" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" >98%</text>
+<text x="636" y="142" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#C3B9AD" >Efectividad en cortes</text><rect x="912" y="0" width="288" height="170" rx="18" fill="#16130F"/>
+<rect x="940" y="26" width="44" height="6" rx="3" fill="#F5670E"/>
+<text x="940" y="104" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" >9+</text>
+<text x="940" y="142" font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#C3B9AD" >Años de experiencia</text>
+</svg>
