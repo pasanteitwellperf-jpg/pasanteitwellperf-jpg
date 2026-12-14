@@ -2,12 +2,12 @@
 
 <a href="https://wellperf.com/"><img src="assets/banner.svg" width="100%" alt="WellPerf - A la vanguardia del Wireline"></a>
 
-<a href="https://wellperf.com/"><img src="assets/btn-web.svg" height="42" alt="wellperf.com"></a>
-<a href="https://www.linkedin.com/company/wellperf/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn de WellPerf"></a>
-<a href="mailto:info@wellperf.com"><img src="assets/btn-correo.svg" height="42" alt="Escríbenos a info@wellperf.com"></a>
-<a href="https://maps.app.goo.gl/4KrxnSNgHMtL8wzn9"><img src="assets/btn-quito.svg" height="42" alt="Oficina matriz en Quito"></a>
-<a href="https://maps.app.goo.gl/T7tdD5wJJVfB25Ue7"><img src="assets/btn-coca.svg" height="42" alt="Base operativa en El Coca"></a>
-<a href="https://wellperf.com/contacto/#trabaja-con-nosotros"><img src="assets/btn-trabaja.svg" height="42" alt="Trabaja con nosotros"></a>
+<a href="https://wellperf.com/"><img src="assets/btn-web.svg" height="38" alt="wellperf.com"></a>
+<a href="https://www.linkedin.com/company/wellperf/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn de WellPerf"></a>
+<a href="mailto:info@wellperf.com"><img src="assets/btn-correo.svg" height="38" alt="Escríbenos a info@wellperf.com"></a>
+<a href="https://maps.app.goo.gl/4KrxnSNgHMtL8wzn9"><img src="assets/btn-quito.svg" height="38" alt="Oficina matriz en Quito"></a>
+<a href="https://maps.app.goo.gl/T7tdD5wJJVfB25Ue7"><img src="assets/btn-coca.svg" height="38" alt="Base operativa en El Coca"></a>
+<a href="https://wellperf.com/contacto/#trabaja-con-nosotros"><img src="assets/btn-trabaja.svg" height="38" alt="Trabaja con nosotros"></a>
 
 </div>
 
